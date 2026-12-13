@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /dyakuyemo/
+
+Sitemap: https://drivingschools.com.ua/sitemap.xml
